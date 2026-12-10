@@ -3,16 +3,15 @@
 Hello! I'm Vismit Parghi, a Biotechnology student interested in exploring biological systems through experimental research and computational approaches.
 
 ## About Me
--Biotechnology undergraduate
--Currently undertaking thesis research at IIT Gandhinagar (IITGN)
--Interested in molecular biology and protein biochemistry
--Exploring computational biology and bioinformatics
--Aspiring to contribute to scientific research and discovery
+- Biotechnology undergraduate
+- Currently undertaking thesis research at IIT Gandhinagar (IITGN)
+- Interested in molecular biology and protein biochemistry
+- Exploring computational biology and bioinformatics
+- Aspiring to contribute to scientific research and discovery
 
 ## Areas of Interest
 - Molecular Biology
 - Protein Biochemistry
-- 
 - Structural Biology
 - Bioinformatics
 - Computational Biology
